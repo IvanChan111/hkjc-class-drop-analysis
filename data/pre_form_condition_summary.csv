@@ -1,0 +1,7 @@
+group,events,starts_first_3,wins,win_rate_pct,placed_top3,place_rate_pct,start1_starts,start1_win_rate_pct,start1_place_rate_pct,start2_starts,start2_win_rate_pct,start2_place_rate_pct,start3_starts,start3_win_rate_pct,start3_place_rate_pct,drop_start_median_win_odds
+pre_top5_or_lbw_lt5,73,144,15,10.4,30,20.8,73,6.8,16.4,47,12.8,23.4,24,16.7,29.2,12.0
+neither,55,95,3,3.2,16,16.8,55,3.6,18.2,27,3.7,14.8,13,0.0,15.4,28.0
+pre_top5,28,54,9,16.7,14,25.9,28,14.3,25.0,19,15.8,21.1,7,28.6,42.9,10.5
+pre_6th_or_worse_but_lbw_lt5,45,90,6,6.7,16,17.8,45,2.2,11.1,28,10.7,25.0,17,11.8,23.5,15.0
+pre_lbw_gte8,21,30,0,0.0,2,6.7,21,0.0,4.8,6,0.0,0.0,3,0.0,33.3,36.0
+all,128,239,18,7.5,46,19.2,128,5.5,17.2,74,9.5,20.3,37,10.8,24.3,17.0
